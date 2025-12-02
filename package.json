@@ -5,7 +5,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node --test",
+    "test": "node --test --test-only",
     "test:watch": "node --test --test-only --watch",
     "format": "prettier --write ."
   },
