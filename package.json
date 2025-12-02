@@ -1,0 +1,26 @@
+{
+  "name": "bitwiser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --test-only --watch",
+    "format": "prettier --write ."
+  },
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@10.24.0",
+  "dependencies": {
+    "@types/node": "^24.10.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.3",
+    "typescript": "^5.9.3"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true
+  }
+}
