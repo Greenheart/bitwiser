@@ -4,7 +4,6 @@ import {
   extractBitsBetweenPositions,
   extractNBitsFromRight,
 } from './extractors.ts'
-import {} from './old.ts'
 import { getBinaryString } from './utils.ts'
 import { getBitLength } from './getBitLength.ts'
 
